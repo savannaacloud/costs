@@ -1,0 +1,21 @@
+prefix = "costs"
+region = "ng-abuja-1"
+
+# Cost-allocation tags. These are the dimensions Cost Explorer will let
+# you group + filter by. After apply, enable each one in the console at
+# https://savannaa.com/billing/cost-allocation, then `tag` any resource
+# you want grouped into a bucket.
+cost_allocation_tags = {
+  Environment = "production"
+  CostCenter  = "engineering"
+  Owner       = "platform-team"
+  Project     = "savannaa-platform"
+
+  # Add your own conventions:
+  # Service     = "api"
+  # Component   = "billing"
+  # Tenant      = "acme-corp"
+}
+
+# Which plans the module exposes prices for (drives the README table)
+plans_to_show = ["m1.small", "m1.medium", "m1.large", "r1.medium", "c1.large"]
